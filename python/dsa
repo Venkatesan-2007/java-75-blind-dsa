@@ -1,0 +1,7 @@
+def twosum(nums, target):
+    nums_dict = {}
+    for i,nums in enumerate(nums):
+        x=target-nums
+        if x in nums_dict:
+            return [nums_dict[x],i]
+        nums_dict[nums] = i

@@ -1,3 +1,8 @@
 day-two sum
 logic
 brute force -o(n^2)
+
+
+dsa-logic o(n)
+x+y=target
+target-y=x
