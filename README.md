@@ -2,12 +2,12 @@
 
 My progress tracker for the **Blind 75** LeetCode problem set.
 
-- **Progress:** 0 / 75
+- **Progress:** 1 / 75
 
 ---
 
 ## Array (10)
-- [ ] **1.** [Two Sum](https://leetcode.com) — `Easy`
+- [/] **1.** [Two Sum](https://leetcode.com) — `Easy`
 - [ ] **121.** [Best Time to Buy and Sell Stock](https://leetcode.com) — `Easy`
 - [ ] **217.** [Contains Duplicate](https://leetcode.com) — `Easy`
 - [ ] **238.** [Product of Array Except Self](https://leetcode.com) — `Medium`
