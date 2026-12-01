@@ -1,0 +1,3 @@
+day-two sum
+logic
+brute force -o(n^2)
